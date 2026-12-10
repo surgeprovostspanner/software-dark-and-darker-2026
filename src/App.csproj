@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>software-dark-and-darker-2026</AssemblyName>
+  </PropertyGroup>
+</Project>
+# tmdd-d6ec
