@@ -1,0 +1,5 @@
+# software-dark-and-darker-2026 gems (build ea3w-4b4642)
+source "https://rubygems.org"
+
+gem "rspec"
+# rsjs-fbd6
