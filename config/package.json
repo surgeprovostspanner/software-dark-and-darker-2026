@@ -1,0 +1,15 @@
+{
+  "build": "ea3w-4b4642",
+  "stack": [
+    "csharp",
+    "ruby",
+    "lua"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 307,
+  "rev": "fbpw-b4b0"
+}
